@@ -6,3 +6,6 @@ execute:frappe.delete_doc_if_exists("Property Setter", "Customer-tax_id-allow_in
 
 [post_model_sync]
 # Patches added in this section will be executed after doctypes are migrated
+mu_company.patches.migrate_custom_note_to_remarks
+mu_company.patches.drop_orphan_custom_note_columns
+mu_company.patches.restore_invoice_note_position

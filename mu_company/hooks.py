@@ -5,24 +5,6 @@ app_description = "Mu"
 app_email = "mu@company.com"
 app_license = "mit"
 
-fixtures = [
-	{"dt": "Custom Field", "filters": [["module", "=", "Mu Company"]]},
-	{
-		"dt": "Property Setter",
-		"filters": [
-			[
-				"name",
-				"in",
-				[
-					"Item-item_name-allow_in_quick_entry",
-					"Customer-main-field_order",
-					"Customer-custom_vat_registration_number-allow_in_quick_entry",
-				],
-			]
-		],
-	},
-]
-
 # Apps
 # ------------------
 
@@ -101,7 +83,7 @@ fixtures = [
 # ------------
 
 # before_install = "mu_company.install.before_install"
-# after_install = "mu_company.install.after_install"
+after_install = "mu_company.install.after_install"
 
 # Uninstallation
 # ------------
