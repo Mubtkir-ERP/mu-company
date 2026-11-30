@@ -10,3 +10,4 @@ mu_company.patches.migrate_custom_note_to_remarks
 mu_company.patches.drop_orphan_custom_note_columns
 mu_company.patches.restore_invoice_note_position
 mu_company.patches.sync_moved_reports
+mu_company.patches.reclaim_all_tax_report
