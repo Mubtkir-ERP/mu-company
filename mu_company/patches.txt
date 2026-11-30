@@ -9,3 +9,4 @@ execute:frappe.delete_doc_if_exists("Property Setter", "Customer-tax_id-allow_in
 mu_company.patches.migrate_custom_note_to_remarks
 mu_company.patches.drop_orphan_custom_note_columns
 mu_company.patches.restore_invoice_note_position
+mu_company.patches.sync_moved_reports
