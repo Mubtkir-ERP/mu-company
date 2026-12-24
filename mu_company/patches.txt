@@ -12,3 +12,4 @@ mu_company.patches.restore_invoice_note_position
 mu_company.patches.sync_moved_reports
 mu_company.patches.reclaim_all_tax_report
 mu_company.patches.setup_subscription_services
+mu_company.patches.cleanup_legacy_accounting_doctypes
