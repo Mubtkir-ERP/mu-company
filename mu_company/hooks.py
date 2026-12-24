@@ -139,6 +139,7 @@ after_install = "mu_company.install.after_install"
 
 doc_events = {
 	"Item": {"validate": "mu_company.events.cust_item.clear_auto_description"},
+	"Customer": {"after_insert": "mu_company.events.customer_subscription.create_initial_subscription"},
 }
 
 # Scheduled Tasks
@@ -177,9 +178,9 @@ doc_events = {
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
-# override_doctype_dashboards = {
-# 	"Task": "mu_company.task.get_dashboard_data"
-# }
+override_doctype_dashboards = {
+	"Customer": "mu_company.events.customer_subscription.extend_customer_dashboard"
+}
 
 # exempt linked doctypes from being automatically cancelled
 #

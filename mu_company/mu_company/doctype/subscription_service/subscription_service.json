@@ -1,0 +1,138 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:service_name",
+ "creation": "2026-12-24 17:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service_name",
+  "is_active",
+  "default_billing_period",
+  "column_break_main",
+  "enable_whatsapp_alerts",
+  "reminder_days_before",
+  "whatsapp_section",
+  "activation_message_template",
+  "reminder_message_template",
+  "field_rules_section",
+  "field_rules"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Name",
+   "no_copy": 1,
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "default": "Annual",
+   "fieldname": "default_billing_period",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Default Billing Period",
+   "options": "Monthly\nQuarterly\nSemi-Annual\nAnnual\nOne-Time\nCustom"
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_whatsapp_alerts",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enable WhatsApp Alerts"
+  },
+  {
+   "default": "7",
+   "fieldname": "reminder_days_before",
+   "fieldtype": "Int",
+   "label": "Reminder Days Before Expiry"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "whatsapp_section",
+   "fieldtype": "Section Break",
+   "label": "WhatsApp Templates"
+  },
+  {
+   "description": "Optional header/footer text for activation WhatsApp messages.",
+   "fieldname": "activation_message_template",
+   "fieldtype": "Small Text",
+   "label": "Activation Message Template"
+  },
+  {
+   "description": "Optional header/footer text for expiry reminder WhatsApp messages.",
+   "fieldname": "reminder_message_template",
+   "fieldtype": "Small Text",
+   "label": "Reminder Message Template"
+  },
+  {
+   "fieldname": "field_rules_section",
+   "fieldtype": "Section Break",
+   "label": "Field Rules"
+  },
+  {
+   "description": "Control which Service Subscription fields are visible, mandatory, or included in WhatsApp messages for this service.",
+   "fieldname": "field_rules",
+   "fieldtype": "Table",
+   "label": "Service Field Rules",
+   "options": "Service Field Rule"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-24 17:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mu Company",
+ "name": "Subscription Service",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Sales User"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

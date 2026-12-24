@@ -1,0 +1,752 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-12-24 17:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer",
+  "customer_name",
+  "mobile_no",
+  "enable_whatsapp_alerts",
+  "column_break_core",
+  "service_type",
+  "item",
+  "subscription_type",
+  "subscription_status",
+  "billing_section",
+  "billing_period",
+  "duration_months",
+  "amount",
+  "column_break_dates",
+  "start_date",
+  "end_date",
+  "notes",
+  "account_section",
+  "account_no",
+  "support_no",
+  "username",
+  "email",
+  "column_break_account",
+  "password",
+  "account_url",
+  "quick_login_url",
+  "capacity_section",
+  "users_count",
+  "branches_count",
+  "warehouses_count",
+  "devices_count",
+  "license_key",
+  "column_break_capacity",
+  "license_type",
+  "dongle_number",
+  "supports_zatca_phase2",
+  "purchase_site",
+  "vendor_name",
+  "web_section",
+  "has_domain",
+  "domain_name",
+  "domain_registrar",
+  "has_hosting",
+  "hosting_provider",
+  "hosting_type",
+  "hosting_size",
+  "column_break_web",
+  "has_website",
+  "website_type",
+  "platform_name",
+  "plugins_list",
+  "backup_scheduled",
+  "site_username",
+  "site_password",
+  "emails_count",
+  "primary_email",
+  "mail_panel_url",
+  "mail_panel_username",
+  "mail_panel_password",
+  "infra_section",
+  "provider_name",
+  "connection_type",
+  "connection_url",
+  "connection_reason",
+  "vps_username",
+  "vps_password",
+  "security_type",
+  "vps_payment_date",
+  "vps_service_type",
+  "column_break_infra",
+  "device_type",
+  "serial_number",
+  "whatsapp_numbers_count",
+  "whatsapp_service_number",
+  "automation_platform",
+  "connected_systems",
+  "workflows_count",
+  "automation_url",
+  "automation_hosting",
+  "automation_credentials",
+  "ops_section",
+  "pc_count",
+  "printers_count",
+  "laptops_count",
+  "monitors_count",
+  "software_type",
+  "program_name",
+  "includes_data_entry",
+  "includes_tax_filing",
+  "transfer_date",
+  "column_break_ops",
+  "business_activity",
+  "website_url",
+  "sales_model",
+  "marketing_channels",
+  "monthly_ad_budget",
+  "campaign_goal",
+  "reporting_url",
+  "additional_services_section",
+  "additional_services",
+  "whatsapp_tracking_section",
+  "last_whatsapp_sent_on",
+  "last_whatsapp_type",
+  "last_whatsapp_message"
+ ],
+ "fields": [
+  {
+   "default": "SS-.YY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SS-.YY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "customer.customer_name",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "customer.mobile_no",
+   "fetch_if_empty": 1,
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile / WhatsApp",
+   "options": "Phone"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_whatsapp_alerts",
+   "fieldtype": "Check",
+   "label": "Enable WhatsApp Alerts"
+  },
+  {
+   "fieldname": "column_break_core",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Service Type",
+   "options": "Subscription Service",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Product / Item",
+   "options": "Item"
+  },
+  {
+   "default": "New",
+   "fieldname": "subscription_type",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Subscription Type",
+   "options": "New\nRenewal\nUpgrade\nTrial",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "subscription_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Subscription Status",
+   "options": "Pending Activation\nActive\nExpiring Soon\nExpired\nSuspended\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing & Dates"
+  },
+  {
+   "default": "Annual",
+   "fieldname": "billing_period",
+   "fieldtype": "Select",
+   "label": "Billing Period",
+   "options": "Monthly\nQuarterly\nSemi-Annual\nAnnual\nOne-Time\nCustom",
+   "reqd": 1
+  },
+  {
+   "default": "12",
+   "fieldname": "duration_months",
+   "fieldtype": "Int",
+   "label": "Duration (Months)"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Service Amount"
+  },
+  {
+   "fieldname": "column_break_dates",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "account_section",
+   "fieldtype": "Section Break",
+   "label": "Account & Credentials"
+  },
+  {
+   "fieldname": "account_no",
+   "fieldtype": "Data",
+   "label": "Account No"
+  },
+  {
+   "fieldname": "support_no",
+   "fieldtype": "Data",
+   "label": "Support No"
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "column_break_account",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Password",
+   "label": "Password"
+  },
+  {
+   "fieldname": "account_url",
+   "fieldtype": "Data",
+   "label": "Account URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "quick_login_url",
+   "fieldtype": "Data",
+   "label": "Quick Login URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Capacity & Licenses"
+  },
+  {
+   "fieldname": "users_count",
+   "fieldtype": "Int",
+   "label": "Users Count"
+  },
+  {
+   "fieldname": "branches_count",
+   "fieldtype": "Int",
+   "label": "Branches Count"
+  },
+  {
+   "fieldname": "warehouses_count",
+   "fieldtype": "Int",
+   "label": "Warehouses Count"
+  },
+  {
+   "fieldname": "devices_count",
+   "fieldtype": "Int",
+   "label": "Devices Count"
+  },
+  {
+   "fieldname": "license_key",
+   "fieldtype": "Data",
+   "label": "License Key"
+  },
+  {
+   "fieldname": "column_break_capacity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "license_type",
+   "fieldtype": "Data",
+   "label": "License Type"
+  },
+  {
+   "fieldname": "dongle_number",
+   "fieldtype": "Data",
+   "label": "Dongle Number"
+  },
+  {
+   "default": "0",
+   "fieldname": "supports_zatca_phase2",
+   "fieldtype": "Check",
+   "label": "Supports ZATCA Phase 2"
+  },
+  {
+   "fieldname": "purchase_site",
+   "fieldtype": "Data",
+   "label": "Purchase Site"
+  },
+  {
+   "fieldname": "vendor_name",
+   "fieldtype": "Data",
+   "label": "Vendor Name"
+  },
+  {
+   "fieldname": "web_section",
+   "fieldtype": "Section Break",
+   "label": "Domain, Hosting, Website & Email"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_domain",
+   "fieldtype": "Check",
+   "label": "Has Domain"
+  },
+  {
+   "fieldname": "domain_name",
+   "fieldtype": "Data",
+   "label": "Domain"
+  },
+  {
+   "fieldname": "domain_registrar",
+   "fieldtype": "Data",
+   "label": "Domain Registrar"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_hosting",
+   "fieldtype": "Check",
+   "label": "Has Hosting"
+  },
+  {
+   "fieldname": "hosting_provider",
+   "fieldtype": "Data",
+   "label": "Hosting Provider"
+  },
+  {
+   "fieldname": "hosting_type",
+   "fieldtype": "Select",
+   "label": "Hosting Type",
+   "options": "\nShared\nCloud\nVPS\nDedicated"
+  },
+  {
+   "fieldname": "hosting_size",
+   "fieldtype": "Data",
+   "label": "Hosting Size"
+  },
+  {
+   "fieldname": "column_break_web",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_website",
+   "fieldtype": "Check",
+   "label": "Has Website"
+  },
+  {
+   "fieldname": "website_type",
+   "fieldtype": "Data",
+   "label": "Website Type"
+  },
+  {
+   "fieldname": "platform_name",
+   "fieldtype": "Data",
+   "label": "Platform Name"
+  },
+  {
+   "fieldname": "plugins_list",
+   "fieldtype": "Small Text",
+   "label": "Plugins List"
+  },
+  {
+   "default": "0",
+   "fieldname": "backup_scheduled",
+   "fieldtype": "Check",
+   "label": "Backup Scheduled"
+  },
+  {
+   "fieldname": "site_username",
+   "fieldtype": "Data",
+   "label": "Site Username"
+  },
+  {
+   "fieldname": "site_password",
+   "fieldtype": "Password",
+   "label": "Site Password"
+  },
+  {
+   "fieldname": "emails_count",
+   "fieldtype": "Int",
+   "label": "Emails Count"
+  },
+  {
+   "fieldname": "primary_email",
+   "fieldtype": "Data",
+   "label": "Primary Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "mail_panel_url",
+   "fieldtype": "Data",
+   "label": "Mail Panel URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "mail_panel_username",
+   "fieldtype": "Data",
+   "label": "Mail Panel Username"
+  },
+  {
+   "fieldname": "mail_panel_password",
+   "fieldtype": "Password",
+   "label": "Mail Panel Password"
+  },
+  {
+   "fieldname": "infra_section",
+   "fieldtype": "Section Break",
+   "label": "Network, VPS, PBX & Automation"
+  },
+  {
+   "fieldname": "provider_name",
+   "fieldtype": "Data",
+   "label": "Provider Name"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type"
+  },
+  {
+   "fieldname": "connection_url",
+   "fieldtype": "Data",
+   "label": "Connection URL"
+  },
+  {
+   "fieldname": "connection_reason",
+   "fieldtype": "Small Text",
+   "label": "Connection Reason"
+  },
+  {
+   "fieldname": "vps_username",
+   "fieldtype": "Data",
+   "label": "VPS Username"
+  },
+  {
+   "fieldname": "vps_password",
+   "fieldtype": "Password",
+   "label": "VPS Password"
+  },
+  {
+   "fieldname": "security_type",
+   "fieldtype": "Data",
+   "label": "Security Type"
+  },
+  {
+   "fieldname": "vps_payment_date",
+   "fieldtype": "Date",
+   "label": "VPS Payment Date"
+  },
+  {
+   "fieldname": "vps_service_type",
+   "fieldtype": "Data",
+   "label": "VPS Service Type"
+  },
+  {
+   "fieldname": "column_break_infra",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "device_type",
+   "fieldtype": "Data",
+   "label": "Device Type"
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number"
+  },
+  {
+   "fieldname": "whatsapp_numbers_count",
+   "fieldtype": "Int",
+   "label": "WhatsApp Numbers Count"
+  },
+  {
+   "fieldname": "whatsapp_service_number",
+   "fieldtype": "Data",
+   "label": "WhatsApp Service Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "automation_platform",
+   "fieldtype": "Select",
+   "label": "Automation Platform",
+   "options": "\nn8n\nMake\nZapier\nCustom API\nOther"
+  },
+  {
+   "fieldname": "connected_systems",
+   "fieldtype": "Small Text",
+   "label": "Connected Systems"
+  },
+  {
+   "fieldname": "workflows_count",
+   "fieldtype": "Int",
+   "label": "Workflows Count"
+  },
+  {
+   "fieldname": "automation_url",
+   "fieldtype": "Data",
+   "label": "Automation URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "automation_hosting",
+   "fieldtype": "Select",
+   "label": "Automation Hosting",
+   "options": "\nClient Server\nCompany Server\nCloud"
+  },
+  {
+   "fieldname": "automation_credentials",
+   "fieldtype": "Password",
+   "label": "Automation Credentials"
+  },
+  {
+   "fieldname": "ops_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance, Accounting & Marketing"
+  },
+  {
+   "fieldname": "pc_count",
+   "fieldtype": "Int",
+   "label": "PC Count"
+  },
+  {
+   "fieldname": "printers_count",
+   "fieldtype": "Int",
+   "label": "Printers Count"
+  },
+  {
+   "fieldname": "laptops_count",
+   "fieldtype": "Int",
+   "label": "Laptops Count"
+  },
+  {
+   "fieldname": "monitors_count",
+   "fieldtype": "Int",
+   "label": "Monitors Count"
+  },
+  {
+   "fieldname": "software_type",
+   "fieldtype": "Data",
+   "label": "Software Type"
+  },
+  {
+   "fieldname": "program_name",
+   "fieldtype": "Data",
+   "label": "Program Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "includes_data_entry",
+   "fieldtype": "Check",
+   "label": "Includes Data Entry"
+  },
+  {
+   "default": "0",
+   "fieldname": "includes_tax_filing",
+   "fieldtype": "Check",
+   "label": "Includes Tax Filing"
+  },
+  {
+   "fieldname": "transfer_date",
+   "fieldtype": "Date",
+   "label": "Transfer Date"
+  },
+  {
+   "fieldname": "column_break_ops",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "business_activity",
+   "fieldtype": "Data",
+   "label": "Business Activity"
+  },
+  {
+   "fieldname": "website_url",
+   "fieldtype": "Data",
+   "label": "Website URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "sales_model",
+   "fieldtype": "Select",
+   "label": "Sales Model",
+   "options": "\nB2B\nB2C\nB2B & B2C"
+  },
+  {
+   "fieldname": "marketing_channels",
+   "fieldtype": "Small Text",
+   "label": "Marketing Channels"
+  },
+  {
+   "fieldname": "monthly_ad_budget",
+   "fieldtype": "Currency",
+   "label": "Monthly Ad Budget"
+  },
+  {
+   "fieldname": "campaign_goal",
+   "fieldtype": "Select",
+   "label": "Campaign Goal",
+   "options": "\nSales\nLeads\nTraffic\nAwareness"
+  },
+  {
+   "fieldname": "reporting_url",
+   "fieldtype": "Data",
+   "label": "Reporting URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "additional_services_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Services"
+  },
+  {
+   "fieldname": "additional_services",
+   "fieldtype": "Table",
+   "label": "Additional Services",
+   "options": "Subscription Additional Service"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "whatsapp_tracking_section",
+   "fieldtype": "Section Break",
+   "label": "WhatsApp Notification Log"
+  },
+  {
+   "fieldname": "last_whatsapp_sent_on",
+   "fieldtype": "Datetime",
+   "label": "Last WhatsApp Sent On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_whatsapp_type",
+   "fieldtype": "Data",
+   "label": "Last WhatsApp Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_whatsapp_message",
+   "fieldtype": "Small Text",
+   "label": "Last WhatsApp Message",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-24 17:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mu Company",
+ "name": "Service Subscription",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "customer,customer_name,service_type,domain_name,account_no",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name"
+}

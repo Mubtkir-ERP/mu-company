@@ -11,3 +11,4 @@ mu_company.patches.drop_orphan_custom_note_columns
 mu_company.patches.restore_invoice_note_position
 mu_company.patches.sync_moved_reports
 mu_company.patches.reclaim_all_tax_report
+mu_company.patches.setup_subscription_services

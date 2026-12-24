@@ -1480,5 +1480,126 @@
   "translatable": 0,
   "unique": 0,
   "width": null
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_onboarding_section",
+  "fieldtype": "Section Break",
+  "label": "Onboarding & Signup Details",
+  "insert_after": "customer_details",
+  "module": "Mu Company",
+  "name": "Customer-custom_onboarding_section",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_english_name",
+  "fieldtype": "Data",
+  "label": "Company Name (English)",
+  "insert_after": "custom_onboarding_section",
+  "module": "Mu Company",
+  "name": "Customer-custom_english_name",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_contact_person",
+  "fieldtype": "Data",
+  "label": "Contact Person",
+  "insert_after": "custom_english_name",
+  "module": "Mu Company",
+  "name": "Customer-custom_contact_person",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_whatsapp_no",
+  "fieldtype": "Data",
+  "options": "Phone",
+  "label": "WhatsApp Number",
+  "insert_after": "custom_contact_person",
+  "module": "Mu Company",
+  "name": "Customer-custom_whatsapp_no",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_cr_number",
+  "fieldtype": "Data",
+  "label": "CR Number (Signup)",
+  "insert_after": "custom_whatsapp_no",
+  "module": "Mu Company",
+  "name": "Customer-custom_cr_number",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_business_activity",
+  "fieldtype": "Data",
+  "label": "Business Activity (Signup)",
+  "insert_after": "custom_cr_number",
+  "module": "Mu Company",
+  "name": "Customer-custom_business_activity",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_onboarding_col",
+  "fieldtype": "Column Break",
+  "insert_after": "custom_business_activity",
+  "module": "Mu Company",
+  "name": "Customer-custom_onboarding_col",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_zatca_phase",
+  "fieldtype": "Select",
+  "options": "\nلا يوجد\nالمرحلة الأولى فقط\nالمرحلة الأولى والثانية",
+  "label": "ZATCA Phase",
+  "insert_after": "custom_onboarding_col",
+  "module": "Mu Company",
+  "name": "Customer-custom_zatca_phase",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_users_count",
+  "fieldtype": "Int",
+  "label": "Users Count",
+  "insert_after": "custom_zatca_phase",
+  "module": "Mu Company",
+  "name": "Customer-custom_users_count",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_referral_source",
+  "fieldtype": "Data",
+  "label": "Referral Source",
+  "insert_after": "custom_users_count",
+  "module": "Mu Company",
+  "name": "Customer-custom_referral_source",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_marketing_consent",
+  "fieldtype": "Check",
+  "label": "Marketing Consent",
+  "insert_after": "custom_referral_source",
+  "module": "Mu Company",
+  "name": "Customer-custom_marketing_consent",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_signup_notes",
+  "fieldtype": "Small Text",
+  "label": "Signup Notes",
+  "insert_after": "custom_marketing_consent",
+  "module": "Mu Company",
+  "name": "Customer-custom_signup_notes",
+  "doctype": "Custom Field"
  }
 ]

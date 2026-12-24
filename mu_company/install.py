@@ -17,8 +17,10 @@ def after_install():
 	_create_missing_property_setters(fixtures_dir / "property_setter.json")
 
 	from mu_company.invoice_note_position import apply
+	from mu_company.patches.setup_subscription_services import seed_subscription_services
 
 	apply(overwrite=False)
+	seed_subscription_services()
 
 
 def _create_missing_custom_fields(path: Path):
