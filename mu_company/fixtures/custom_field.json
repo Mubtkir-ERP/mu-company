@@ -461,5 +461,26 @@
   "module": "Mu Company",
   "name": "Customer-custom_signup_notes",
   "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_remote_devices_tab",
+  "fieldtype": "Tab Break",
+  "label": "Remote Devices",
+  "insert_after": "custom_signup_notes",
+  "module": "Mu Company",
+  "name": "Customer-custom_remote_devices_tab",
+  "doctype": "Custom Field"
+ },
+ {
+  "dt": "Customer",
+  "fieldname": "custom_remote_devices",
+  "fieldtype": "Table",
+  "options": "Customer Device",
+  "label": "Customer Devices",
+  "insert_after": "custom_remote_devices_tab",
+  "module": "Mu Company",
+  "name": "Customer-custom_remote_devices",
+  "doctype": "Custom Field"
  }
 ]

@@ -87,6 +87,10 @@ function apply_service_rules(frm) {
 			CONFIGURABLE_SECTIONS.forEach((sec) => {
 				frm.toggle_display(sec, Boolean(sectionHasVisible[sec]));
 			});
+
+			if (frm.is_new() && r.message.default_billing_period && frm.doc.billing_period !== r.message.default_billing_period) {
+				frm.set_value("billing_period", r.message.default_billing_period);
+			}
 		},
 	});
 }

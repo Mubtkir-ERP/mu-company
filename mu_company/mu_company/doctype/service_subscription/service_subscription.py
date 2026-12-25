@@ -40,7 +40,7 @@ class ServiceSubscription(Document):
 		missing = []
 		for rule in rules:
 			if rule.get("is_mandatory") and not self.get(rule["fieldname"]):
-				missing.append(rule.get("field_label") or rule["fieldname"])
+				missing.append(_(rule.get("field_label") or rule["fieldname"]))
 		if missing:
 			frappe.throw(
 				_("Missing mandatory fields for {0}: {1}").format(
@@ -51,6 +51,13 @@ class ServiceSubscription(Document):
 	@frappe.whitelist()
 	def build_whatsapp_message(self, message_type="Reminder", log_send=False):
 		"""Build a WhatsApp message from the Subscription Service's field rules."""
+		if not isinstance(message_type, str):
+			frappe.throw(_("Invalid message type"))
+
+		should_log = frappe.parse_json(log_send) if isinstance(log_send, str) else bool(log_send)
+		if should_log:
+			self.check_permission("write")
+
 		service = frappe.get_cached_doc("Subscription Service", self.service_type)
 		template = (
 			service.activation_message_template
@@ -63,29 +70,33 @@ class ServiceSubscription(Document):
 			lines.append(template.strip())
 		else:
 			header = (
-				_("تفاصيل تفعيل اشتراك: {0}").format(self.service_type)
+				_("Subscription Activation Details: {0}").format(self.service_type)
 				if message_type == "Activation"
-				else _("تذكير باشتراك: {0}").format(self.service_type)
+				else _("Subscription Renewal Reminder: {0}").format(self.service_type)
 			)
 			lines.append(header)
 
-		lines.append(f"{_('العميل')}: {self.customer_name or self.customer}")
+		lines.append(f"{_('Customer')}: {self.customer_name or self.customer}")
 		if self.start_date:
-			lines.append(f"{_('بداية الاشتراك')}: {self.start_date}")
+			lines.append(f"{_('Start Date')}: {self.start_date}")
 		if self.end_date:
-			lines.append(f"{_('نهاية الاشتراك')}: {self.end_date}")
+			lines.append(f"{_('End Date')}: {self.end_date}")
 		if self.amount:
-			lines.append(f"{_('القيمة')}: {self.amount}")
+			lines.append(f"{_('Amount')}: {self.amount}")
 
+		meta = frappe.get_meta(self.doctype)
 		allowed_triggers = {"Always", "On Activation" if message_type == "Activation" else "On Reminder"}
 		for rule in service.field_rules:
 			if rule.send_in_whatsapp in allowed_triggers:
+				df = meta.get_field(rule.fieldname)
+				if df and df.fieldtype == "Password":
+					continue
 				val = self.get(rule.fieldname)
 				if val not in (None, "", 0):
-					lines.append(f"{rule.field_label or rule.fieldname}: {val}")
+					lines.append(f"{_(rule.field_label or rule.fieldname)}: {val}")
 
 		message = "\n".join(lines)
-		if frappe.parse_json(log_send) if isinstance(log_send, str) else log_send:
+		if should_log:
 			self.db_set(
 				{
 					"last_whatsapp_sent_on": now_datetime(),
@@ -98,7 +109,11 @@ class ServiceSubscription(Document):
 
 @frappe.whitelist()
 def get_service_field_rules(service_type):
-	if not service_type or not frappe.db.exists("Subscription Service", service_type):
+	if not service_type or not isinstance(service_type, str):
+		return {"rules": [], "default_billing_period": None}
+
+	frappe.has_permission("Service Subscription", "read", throw=True)
+	if not frappe.db.exists("Subscription Service", service_type):
 		return {"rules": [], "default_billing_period": None}
 
 	service = frappe.get_cached_doc("Subscription Service", service_type)

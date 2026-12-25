@@ -277,7 +277,6 @@ Vouchers Entry,قيد سندات
 Warnings,تنبيهات
 Wire Transfer,حوالة مصرفية
 Zero-rated purchases,المشتريات الصفرية
-
 Company is required,الشركة مطلوبة
 Daily,يومي
 From Date and To Date are required,تاريخ البداية والنهاية مطلوبان
@@ -292,3 +291,228 @@ Select Item,اختار المنتج
 Shift Sales,مبيعات الوردية
 Unspecified,غير محدد
 Weekly,أسبوعي
+A blank base is unavailable; totals include known net amounts only. ,الخانة الفارغة تعني وعاءً غير متاح؛ المجاميع تشمل الصافي المعروف فقط.
+A voucher must be mapped only once in the declaration.,يجب ربط المستند مرة واحدة فقط في الإقرار.
+Access Password,كلمة مرور الوصول
+Account & Credentials,الحساب وبيانات الدخول
+Account No,رقم الحساب
+Account URL,رابط الحساب
+Account details are explanatory; each document contributes to totals only once. ,تفاصيل الحسابات للشرح؛ إجمالي المستند يُحتسب مرة واحدة فقط.
+Account {0} does not exists,الحساب {0} غير موجود
+Activation Message Template,قالب رسالة التفعيل
+Active,نشط
+Activity Name,اسم النشاط
+Additional Services,خدمات إضافية
+Always,دائماً
+Amounts are in company currency. The full invoice net amount is not allocated to selected tax accounts. ,المبالغ بعملة الشركة. صافي الفاتورة كامل وليس موزعًا على الحسابات المختارة.
+Annual,سنوي
+AnyDesk ID,رقم AnyDesk
+Automation Credentials,بيانات ربط الأتمتة
+Automation Hosting,استضافة الأتمتة
+Automation Platform,منصة الأتمتة
+Automation URL,رابط الأتمتة
+Awareness,وعي
+Backup Scheduled,جدولة النسخ الاحتياطي
+Base Amount (Company Currency),المبلغ الأساسي (عملة الشركة)
+Billing & Dates,الفوترة والتواريخ
+Billing Period,فترة الاشتراك
+Branch / Location,الفرع / الموقع
+Branches Count,عدد الفروع
+Business Activity,نوع النشاط
+Business Activity (Signup),النشاط (نموذج التسجيل)
+CR Number (Signup),رقم السجل التجاري (نموذج التسجيل)
+Campaign Goal,هدف الحملة
+"Can not filter based on Child Account, if grouped by Account",لا يمكن التصفية بناءً على الحساب الفرعي عند التجميع حسب الحساب
+"Can not filter based on Voucher No, if grouped by Voucher",لا يمكن التصفية بناءً على رقم المستند عند التجميع حسب المستند
+Capacity & Licenses,السعة والتراخيص
+Carried credit must be entered as a positive amount.,يجب إدخال الرصيد المرحّل كمبلغ موجب.
+Classification settings must contain rows.,يجب أن تحتوي إعدادات التصنيف على صفوف.
+Clearance Date,تاريخ المقاصة
+Client Server,سيرفر العميل
+Cloud,سحابي
+Commercial Register No,رقم السجل التجاري
+Company Name (English),اسم الشركة (بالإنجليزي)
+Company Server,سيرفر الشركة
+Connected Systems,الأنظمة المربوطة
+Connection Reason,سبب الربط
+Connection Type,نوع الربط
+Connection URL,رابط الربط
+Contact Person,شخص التواصل
+"Control which Service Subscription fields are visible, mandatory, or included in WhatsApp messages for this service.",تحكم في الحقول الظاهرة والإلزامية والتي تُرسل في رسائل الواتساب لهذه الخدمة.
+Created By,أنشئ بواسطة
+Custom,مخصص
+Custom API,ربط برمجي مخصص (API)
+Customer Device,جهاز العميل
+Customer Devices,أجهزة العميل
+Dedicated,مخصص (Dedicated)
+Default,افتراضي
+Default Billing Period,فترة الاشتراك الافتراضية
+Device Name,اسم الجهاز
+Device Type,نوع الجهاز
+Devices Count,عدد الأجهزة
+Domain,الدومين
+Domain Registrar,موقع الدومين (المسجّل)
+"Domain, Hosting, Website & Email",الدومين والاستضافة والموقع والإيميل
+Dongle Number,رقم الدارة
+Duration (Months),مدة الاشتراك (بالأشهر)
+Email,البريد الإلكتروني
+Emails Count,عدد الإيميلات
+Enable WhatsApp Alerts,تفعيل تنبيهات الواتساب
+End Date,نهاية الاشتراك
+English Name,الاسم بالإنجليزي
+Expired,منتهي
+Expiring Soon,قريب الانتهاء
+Field Label,تسمية الحقل
+Field Rules,قواعد الحقول
+Fieldname,الاسم البرمجي للحقل
+From Date must not be after To Date.,تاريخ البداية يجب ألا يكون بعد تاريخ النهاية.
+Has Domain,يوجد دومين
+Has Hosting,يوجد استضافة
+Has Website,يوجد موقع
+Hosting Provider,موقع الاستضافة
+Hosting Size,حجم الاستضافة
+Hosting Type,نوع الاستضافة
+Includes Data Entry,يشمل إدخال بيانات
+Includes Tax Filing,يشمل رفع الإقرار الضريبي
+Invalid Order Type: {0},نوع ترتيب غير صالح: {0}
+Invalid Type: {0},نوع غير صالح: {0}
+Invalid classification settings.,إعدادات التصنيف غير صالحة.
+Invalid manual amount.,المبلغ اليدوي غير صالح.
+Invalid message type,نوع رسالة غير صالح
+Invalid {0}: {1},{0} غير صالح: {1}
+Is Active,مفعّل
+Item Name,اسم الصنف
+Laptop,لابتوب
+Laptops Count,عدد أجهزة اللابتوب
+Last WhatsApp Message,آخر رسالة واتساب
+Last WhatsApp Sent On,تاريخ آخر إرسال واتساب
+Last WhatsApp Type,نوع آخر رسالة واتساب
+Leads,عملاء محتملون
+License Key,مفتاح الترخيص
+License Type,نوع الترخيص
+Mail Panel Password,كلمة مرور لوحة البريد
+Mail Panel URL,رابط لوحة البريد
+Mail Panel Username,اسم مستخدم لوحة البريد
+"Maintenance, Accounting & Marketing",الصيانة والمحاسبة والتسويق
+Manager Name,اسم المدير
+Mandatory,إلزامي
+Manual amounts must be finite.,يجب أن تكون المبالغ اليدوية أرقاماً محددة.
+Manual declaration rows must have unique valid box numbers.,يجب أن تحتوي صفوف الإقرار اليدوية على أرقام بنود فريدة وصالحة.
+Marketing Channels,المنصات التسويقية المستهدفة
+Marketing Consent,الموافقة التسويقية
+Missing mandatory fields for {0}: {1},حقول إلزامية ناقصة لخدمة {0}: {1}
+Mobile / WhatsApp,الجوال / الواتساب
+Mode of Payment,طريقة الدفع
+Monitors Count,عدد الشاشات
+Monthly,شهري
+Monthly Ad Budget,الميزانية الإعلانية الشهرية
+"Network, VPS, PBX & Automation",الشبكات وVPS والسنترال والأتمتة
+New,جديد
+No,لا
+No Mobile,لا يوجد رقم جوال
+Not permitted to read this Company.,غير مصرح لك بقراءة هذه الشركة.
+Notes,ملاحظات
+On Activation,عند التفعيل
+On Reminder,عند التذكير
+Onboarding & Signup Details,بيانات فتح الحساب والتسجيل
+One-Time,مرة واحدة
+Optional header/footer text for activation WhatsApp messages.,نص اختياري لمقدمة أو خاتمة رسالة التفعيل عبر الواتساب.
+Optional header/footer text for expiry reminder WhatsApp messages.,نص اختياري لمقدمة أو خاتمة رسالة التذكير قبل الانتهاء عبر الواتساب.
+Other,أخرى
+PC Count,عدد الأجهزة المكتبية
+Password,كلمة المرور
+Payment Terms Template,قالب شروط الدفع
+Pending Activation,قيد التفعيل
+Platform Name,اسم المنصة
+Please select a Company.,يرجى اختيار الشركة.
+Please select both dates.,يرجى تحديد التاريخين.
+Plugins List,أسماء الإضافات
+Populate Subscription Fields,جلب حقول شاشة الاشتراكات
+Preview WhatsApp Message,معاينة رسالة الواتساب
+Primary Email,الإيميل الأساسي
+Printers Count,عدد الطابعات
+Product / Item,المنتج / الصنف
+Program Name,اسم البرنامج
+Provider Name,اسم مزود الخدمة
+Purchase Invoice Payment,سداد فاتورة المشتريات
+Purchase Site,موقع الشراء
+Quarterly,ربع سنوي
+Quick Login URL,رابط الدخول السريع
+Rate,السعر
+Reference No,رقم المرجع
+Referral Source,مصدر المعرفة
+Reminder Days Before Expiry,أيام التذكير قبل الانتهاء
+Reminder Message Template,قالب رسالة التذكير
+Remote Devices,أجهزة الدعم عن بُعد
+Renewal,تجديد
+Reporting URL,رابط لوحة التقارير
+Review warnings: ,مراجعة التنبيهات: 
+Review: Classify Tax Accounts,مراجعة: تصنيف حسابات الضريبة
+Review: Configure VAT Return,مراجعة: إعداد جدول الإقرار الضريبي
+Review: Data Warnings,مراجعة: تنبيهات البيانات
+Review: Reconcile GL,مراجعة: مطابقة دفتر الأستاذ
+RustDesk ID,رقم RustDesk
+Sales Model,نوع البيع
+Sales Partner,شريك المبيعات
+Security Type,نوع الحماية
+Select an account to print in account currency,اختر حساباً للطباعة بعملة الحساب
+Selected accounts must be ledger accounts of the selected Company.,يجب أن تكون الحسابات المختارة حسابات دفتر أستاذ تابعة للشركة المحددة.
+Semi-Annual,نصف سنوي
+Send in WhatsApp,الإرسال في الواتساب
+Separate Manual Additions \u2014 Do Not Duplicate Voucher Amounts,إضافات يدوية منفصلة — لا تكرر مبالغ المستندات
+Serial Number,السيريال نمبر
+Series,التسلسل
+Server,سيرفر
+Service Amount,قيمة الخدمة
+Service Field Rule,قاعدة حقل الخدمة
+Service Field Rules,قواعد حقول الخدمة
+Service Name,اسم الخدمة
+Service Subscription,اشتراك الخدمة
+Service Type,نوع الخدمة
+Shared,مشترك (Shared)
+Signup Notes,ملاحظات التسجيل
+Site Password,كلمة مرور الموقع
+Site Username,اسم مستخدم الموقع
+Software Type,نوع البرنامج
+Start Date,بداية الاشتراك
+Status,الحالة
+Subscription Activation Details: {0},تفاصيل تفعيل اشتراك: {0}
+Subscription Additional Service,خدمة إضافية للاشتراك
+Subscription Renewal Reminder: {0},تذكير بتجديد اشتراك: {0}
+Subscription Service,أسماء الخدمات
+Subscription Status,حالة الاشتراك
+Subscription Type,نوع الاشتراك
+Subscriptions,الاشتراكات
+Supplier Group,مجموعة الموردين
+Support No,رقم الدعم
+Supports ZATCA Phase 2,يدعم المرحلة الثانية (زكاة)
+Suspended,موقوف
+TeamViewer ID,رقم TeamViewer
+Traffic,زيارات
+Transfer Date,تاريخ التحويل
+Trial,تجربة
+UltraViewer ID,رقم UltraViewer
+Upgrade,ترقية
+Username,اسم المستخدم
+Users Count,عدد المستخدمين
+VPS,VPS
+VPS Password,كلمة مرور VPS
+VPS Payment Date,تاريخ دفع VPS
+VPS Service Type,نوع خدمة VPS
+VPS Username,اسم مستخدم VPS
+Vendor Name,اسم البائع
+Visible,ظاهر
+Warehouses Count,عدد المستودعات
+Website Type,نوع الموقع
+Website URL,رابط الموقع
+WhatsApp,واتساب
+WhatsApp Notification Log,سجل إشعارات الواتساب
+WhatsApp Number,رقم الواتساب
+WhatsApp Numbers Count,عدد أرقام الواتساب
+WhatsApp Service Number,رقم خدمة الواتساب
+WhatsApp Templates,قوالب رسائل الواتساب
+Workflows Count,عدد السيناريوهات
+ZATCA Phase,مرحلة الفوترة الإلكترونية (الزكاة)
+party,الطرف
+{0} and {1} are mandatory,{0} و {1} إلزاميان
+{0} is mandatory,{0} إلزامي
