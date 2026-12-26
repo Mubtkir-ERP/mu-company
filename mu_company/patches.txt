@@ -14,3 +14,4 @@ mu_company.patches.reclaim_all_tax_report
 mu_company.patches.setup_subscription_services
 mu_company.patches.cleanup_legacy_accounting_doctypes
 mu_company.patches.add_customer_remote_devices
+mu_company.patches.cleanup_removed_signup_fields

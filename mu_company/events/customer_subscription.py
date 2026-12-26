@@ -21,7 +21,7 @@ def create_initial_subscription(doc, method=None):
 		{
 			"doctype": "Service Subscription",
 			"customer": doc.name,
-			"mobile_no": doc.get("custom_whatsapp_no") or doc.get("mobile_no"),
+			"mobile_no": doc.get("mobile_no"),
 			"service_type": service_name,
 			"subscription_type": "New",
 			"subscription_status": "Pending Activation",

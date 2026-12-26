@@ -363,41 +363,10 @@
  },
  {
   "dt": "Customer",
-  "fieldname": "custom_contact_person",
-  "fieldtype": "Data",
-  "label": "Contact Person",
-  "insert_after": "custom_english_name",
-  "module": "Mu Company",
-  "name": "Customer-custom_contact_person",
-  "doctype": "Custom Field"
- },
- {
-  "dt": "Customer",
-  "fieldname": "custom_whatsapp_no",
-  "fieldtype": "Data",
-  "options": "Phone",
-  "label": "WhatsApp Number",
-  "insert_after": "custom_contact_person",
-  "module": "Mu Company",
-  "name": "Customer-custom_whatsapp_no",
-  "doctype": "Custom Field"
- },
- {
-  "dt": "Customer",
-  "fieldname": "custom_cr_number",
-  "fieldtype": "Data",
-  "label": "CR Number (Signup)",
-  "insert_after": "custom_whatsapp_no",
-  "module": "Mu Company",
-  "name": "Customer-custom_cr_number",
-  "doctype": "Custom Field"
- },
- {
-  "dt": "Customer",
   "fieldname": "custom_business_activity",
   "fieldtype": "Data",
   "label": "Business Activity (Signup)",
-  "insert_after": "custom_cr_number",
+  "insert_after": "custom_english_name",
   "module": "Mu Company",
   "name": "Customer-custom_business_activity",
   "doctype": "Custom Field"
