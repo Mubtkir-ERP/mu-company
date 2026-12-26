@@ -7,13 +7,11 @@
  "field_order": [
   "device_name",
   "device_type",
-  "branch_location",
+  "contact",
   "is_active",
   "column_break_remote",
-  "anydesk_id",
-  "rustdesk_id",
-  "teamviewer_id",
-  "ultraviewer_id",
+  "remote_program",
+  "remote_id",
   "access_password",
   "notes"
  ],
@@ -34,9 +32,11 @@
    "options": "PC\nLaptop\nServer\nPOS\nOther"
   },
   {
-   "fieldname": "branch_location",
-   "fieldtype": "Data",
-   "label": "Branch / Location"
+   "fieldname": "contact",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee / Contact",
+   "options": "Contact"
   },
   {
    "default": "1",
@@ -50,27 +50,20 @@
    "fieldtype": "Column Break"
   },
   {
-   "fieldname": "anydesk_id",
-   "fieldtype": "Data",
+   "default": "AnyDesk",
+   "fieldname": "remote_program",
+   "fieldtype": "Select",
    "in_list_view": 1,
-   "label": "AnyDesk ID"
+   "label": "Remote Program",
+   "options": "AnyDesk\nRustDesk\nTeamViewer\nUltraViewer\nOther",
+   "reqd": 1
   },
   {
-   "fieldname": "rustdesk_id",
+   "fieldname": "remote_id",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "RustDesk ID"
-  },
-  {
-   "fieldname": "teamviewer_id",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "TeamViewer ID"
-  },
-  {
-   "fieldname": "ultraviewer_id",
-   "fieldtype": "Data",
-   "label": "UltraViewer ID"
+   "label": "Remote ID",
+   "reqd": 1
   },
   {
    "fieldname": "access_password",
@@ -86,7 +79,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-12-25 13:45:00.000000",
+ "modified": "2026-12-26 23:40:00.000000",
  "modified_by": "Administrator",
  "module": "Mu Company",
  "name": "Customer Device",
