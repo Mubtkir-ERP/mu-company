@@ -8,6 +8,24 @@ GROUP_TO_SERVICE = {
 }
 
 
+def sync_customer_tax_id(doc, method=None):
+	"""Keep standard tax_id and custom_vat_registration_number synchronized on Customer."""
+	if not doc.meta.has_field("custom_vat_registration_number"):
+		return
+
+	tax_id = doc.get("tax_id")
+	vat_no = doc.get("custom_vat_registration_number")
+
+	if tax_id and not vat_no:
+		doc.custom_vat_registration_number = tax_id
+	elif vat_no and not tax_id:
+		doc.tax_id = vat_no
+	elif doc.has_value_changed("tax_id") and not doc.has_value_changed("custom_vat_registration_number"):
+		doc.custom_vat_registration_number = tax_id
+	elif doc.has_value_changed("custom_vat_registration_number") and not doc.has_value_changed("tax_id"):
+		doc.tax_id = vat_no
+
+
 def create_initial_subscription(doc, method=None):
 	"""Auto-create a Pending Activation Service Subscription when a Customer is onboarded from Mubtkir/Daftra signup."""
 	service_name = GROUP_TO_SERVICE.get(doc.customer_group)

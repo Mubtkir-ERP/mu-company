@@ -139,7 +139,10 @@ after_install = "mu_company.install.after_install"
 
 doc_events = {
 	"Item": {"validate": "mu_company.events.cust_item.clear_auto_description"},
-	"Customer": {"after_insert": "mu_company.events.customer_subscription.create_initial_subscription"},
+	"Customer": {
+		"validate": "mu_company.events.customer_subscription.sync_customer_tax_id",
+		"after_insert": "mu_company.events.customer_subscription.create_initial_subscription",
+	},
 }
 
 # Scheduled Tasks
