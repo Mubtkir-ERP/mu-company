@@ -1,13 +1,13 @@
-'Closing (Opening + Total)','الختامي (الافتتاحي + الاجمالي)'
+'Closing (Opening + Total)','الختامي (الافتتاحي + الإجمالي)'
 'Opening','افتتاحي'
-'Total','الاجمالي'
+'Total','الإجمالي'
 A blank base is unavailable; totals include known net amounts only.,الخانة الفارغة تعني وعاءً غير متاح؛ المجاميع تشمل الصافي المعروف فقط.
 Account,الحساب
 Account Details,تفصيل الحسابات
-Account details are explanatory; each document contributes to totals only once.,تفاصيل الحسابات للشرح؛ اجمالي المستند يُحتسب مرة واحدة فقط.
+Account details are explanatory; each document contributes to totals only once.,تفاصيل الحسابات للشرح؛ إجمالي المستند يُحتسب مرة واحدة فقط.
 Accounts,الحسابات
-Add Columns in Transaction Currency,اضافة اعمدة بعملة المعاملة
-Additional Salary,راتب اضافي
+Add Columns in Transaction Currency,إضافة أعمدة بعملة المعاملة
+Additional Salary,راتب إضافي
 Adjustment,تسويات
 Against Account,الحساب المقابل
 Against Voucher,المستند المقابل
@@ -17,17 +17,17 @@ All,الكل
 All Tax Report,تقرير الضرائب الشامل
 All Tax Report - Detailed,التقرير الضريبي - مفصل
 All Tax Report - Summary,التقرير الضريبي - مختصر
-All Tax Report - VAT Return,التقرير الضريبي - جدول الاقرار
+All Tax Report - VAT Return,التقرير الضريبي - جدول الإقرار
 Amount,المبلغ
 Amount Before VAT,المبلغ قبل الضريبة
 Amounts are in company currency. The full invoice net amount is not allocated to selected tax accounts.,المبالغ بعملة الشركة. صافي الفاتورة كامل وليس موزعًا على الحسابات المختارة.
-Asset Depr Schedule,جدول اهلاك الاصول
-Asset Depreciation,اهلاك الاصول
+Asset Depr Schedule,جدول إهلاك الأصول
+Asset Depreciation,إهلاك الأصول
 Balance,الرصيد
 Balance ({0}),الرصيد ({0})
 Bank Transaction,معاملة بنكية
 Bank Transfer,تحويل بنكي
-Base Addition,اضافة للوعاء
+Base Addition,إضافة للوعاء
 Base Adjustment,مبلغ تعديل الوعاء
 Both debit and credit movements exist; review account details,توجد حركات مدينة ودائنة؛ راجع تفصيل الحسابات
 Box,البند
@@ -44,27 +44,27 @@ Cheque,شيك
 Classification,التصنيف
 Classification Complete,مكتمل التصنيف
 Classification complete for the entered data; review before filing.,مكتمل التصنيف حسب المدخلات؛ يحتاج مراجعة قبل التقديم.
-Classification is used for tax review. Excluded movements remain in GL reconciliation. Settings are stored in this browser for this user and company.,التصنيف يحدد ملخص المخرجات والمدخلات والتسويات. الاستبعاد لا يحذف الحركة من مطابقة الاستاذ. الاعدادات محفوظة لهذا المستخدم والشركة في هذا المتصفح.
+Classification is used for tax review. Excluded movements remain in GL reconciliation. Settings are stored in this browser for this user and company.,التصنيف يحدد ملخص المخرجات والمدخلات والتسويات. الاستبعاد لا يحذف الحركة من مطابقة الأستاذ. الإعدادات محفوظة لهذا المستخدم والشركة في هذا المتصفح.
 Classified Adjustments,التسويات المصنفة
 Classify Tax Accounts,تصنيف حسابات الضريبة
 Closing,الختامي
-Closing (Opening + Total),الختامي (الافتتاحي + الاجمالي)
+Closing (Opening + Total),الختامي (الافتتاحي + الإجمالي)
 Closing Balance,الرصيد الختامي
 Company,الشركة
-Company is mandatory,الشركة الزامية
-Configure VAT Return,اعداد جدول الاقرار
+Company is mandatory,الشركة إلزامية
+Configure VAT Return,إعداد جدول الإقرار
 Confirm Full Invoice Base,اعتماد كامل صافي الفاتورة
-Consider Accounting Dimensions,اعتبار الابعاد المحاسبية
+Consider Accounting Dimensions,اعتبار الأبعاد المحاسبية
 Cost Center,مركز التكلفة
 Credit,دائن
 Credit (Transaction),دائن (عملة المعاملة)
 Credit ({0}),دائن ({0})
 Credit Card,بطاقة ائتمان
-Credit Note,اشعار دائن
-Credit Note Issued,تم اصدار اشعار دائن
+Credit Note,إشعار دائن
+Credit Note Issued,تم إصدار إشعار دائن
 Currency,العملة
 Customer,عميل
-Customer Balances by Sales Person,ارصدة العملاء حسب مندوب المبيعات
+Customer Balances by Sales Person,أرصدة العملاء حسب مندوب المبيعات
 Customer Group,مجموعة العملاء
 Customer Name,اسم العميل
 Data Warnings,تنبيهات البيانات
@@ -79,16 +79,16 @@ Difference,الفرق
 Document,مستند
 Document Group,مجموعة المستندات
 Document Net,صافي المستندات
-Document is not mapped to a return box,المستند غير مصنف في الاقرار
-Document status conflicts with uncancelled GL movement,حالة المستند لا تتفق مع حركة الاستاذ غير الملغاة
+Document is not mapped to a return box,المستند غير مصنف في الإقرار
+Document status conflicts with uncancelled GL movement,حالة المستند لا تتفق مع حركة الأستاذ غير الملغاة
 Domestic zero-rated sales,المبيعات المحلية الصفرية
 Donor,متبرع
 Draft,مسودة
-ERPNext Payment Entries,سندات القبض والصرف الاصلية
+ERPNext Payment Entries,سندات القبض والصرف الأصلية
 Employee,موظف
-Employee Referrals,احالات الموظفين
-Excluded,مستبعد من الاقرار
-Excluded from Return (Net),مستبعد من الاقرار (صافي)
+Employee Referrals,إحالات الموظفين
+Excluded,مستبعد من الإقرار
+Excluded from Return (Net),مستبعد من الإقرار (صافي)
 Exempt purchases,المشتريات المعفاة
 Exempt sales,المبيعات المعفاة
 Expense Claim,طلب مصروفات
@@ -97,40 +97,40 @@ Export failed; check the inputs and permissions,تعذر تصدير التقري
 Exports,الصادرات
 Finance Book,دفتر المالية
 From Date,من تاريخ
-From Date must be before To Date,من تاريخ يجب ان يكون قبل الى تاريخ
+From Date must be before To Date,من تاريخ يجب أن يكون قبل إلى تاريخ
 From Time,من وقت
-GL Entry,قيد دفتر الاستاذ العام
-General Ledger,دفتر الاستاذ العام
+GL Entry,قيد دفتر الأستاذ العام
+General Ledger,دفتر الأستاذ العام
 Generated At,وقت الاستخراج
-Grand Total,المجموع الاجمالي
+Grand Total,المجموع الإجمالي
 Hidden by Filters,مخفي بالفلاتر
-Ignore Exchange Rate Revaluation and Gain / Loss Journals,تجاهل قيود اعادة تقييم سعر الصرف وارباح/خسائر فرق العملة
-Ignore System Generated Credit / Debit Notes,تجاهل اشعارات الدائن / المدين التي ينشئها النظام
+Ignore Exchange Rate Revaluation and Gain / Loss Journals,تجاهل قيود إعادة تقييم سعر الصرف وأرباح/خسائر فرق العملة
+Ignore System Generated Credit / Debit Notes,تجاهل إشعارات الدائن / المدين التي ينشئها النظام
 Imports with VAT paid at import,الاستيرادات المدفوعة عند الاستيراد
 Include Default FB Entries,تضمين قيود دفتر المالية الافتراضي
-Include Invoices with Zero Total Taxes,اضافة الفواتير ذات اجمالي الضرائب الصفري
-Include Zero Net Tax,اظهار صافي الضريبة الصفري
+Include Invoices with Zero Total Taxes,إضافة الفواتير ذات إجمالي الضرائب الصفري
+Include Zero Net Tax,إظهار صافي الضريبة الصفري
 Incomplete Draft,مسودة غير مكتملة
 Incomplete draft: {0} vouchers require review. Incomplete boxes: {1}.,مسودة غير مكتملة: {0} مستندات تحتاج مراجعة. البنود غير المكتملة: {1}.
-Incomplete return boxes: {0}. Warnings do not change amounts automatically.,بنود الاقرار غير المكتملة: {0}. التنبيهات لا تغير الارقام تلقائيًا.
+Incomplete return boxes: {0}. Warnings do not change amounts automatically.,بنود الإقرار غير المكتملة: {0}. التنبيهات لا تغير الأرقام تلقائيًا.
 Input,مدخلات
 Input VAT,ضريبة المدخلات
 Internal Transfer,تحويل داخلي
-Invoice net amounts are complete; totals include known bases only. Do not sum account details again.,صافي الفواتير كامل؛ المجاميع تشمل الاوعية المعروفة فقط. تفاصيل الحسابات لا تُجمع مرة ثانية.
+Invoice net amounts are complete; totals include known bases only. Do not sum account details again.,صافي الفواتير كامل؛ المجاميع تشمل الأوعية المعروفة فقط. تفاصيل الحسابات لا تُجمع مرة ثانية.
 Invoiced Amount,المبلغ المفوتر
 Item,الصنف
 Item Row,صف صنف
 Journal Entries,القيود اليومية
 Journal Entry,قيد يومية
 Known Net Amount,صافي المبلغ المعروف
-Landed Cost Voucher,مستند التكاليف الاضافية
-Ledger Net,صافي الاستاذ
+Landed Cost Voucher,مستند التكاليف الإضافية
+Ledger Net,صافي الأستاذ
 Letter head rendering failed. Check its template and company fields.,تعذر تجهيز الترويسة. راجع قالبها وحقول الشركة.
 Mada,مدى
-Manual Additions and Adjustments (Company Currency),الاضافات والتعديلات (ريال / عملة الشركة)
+Manual Additions and Adjustments (Company Currency),الإضافات والتعديلات (ريال / عملة الشركة)
 Manual Base (Returns Negative),وعاء يدوي (المرتجع بالسالب)
 Map Visible Vouchers,تصنيف المستندات الظاهرة
-Map each voucher once. Confirm the full invoice base only when it belongs entirely to one box and matches the selected account scope; otherwise enter the correct base manually. Payment amounts are not tax bases. Multi-box vouchers need manual allocation and review.,صنّف كل مستند مرة واحدة. اعتمد كامل صافي الفاتورة فقط اذا كان الوعاء يخص بندًا واحدًا بالكامل ويطابق نطاق الحسابات المختارة؛ والا ادخل الوعاء الصحيح يدويًا. لا يُستنتج الوعاء من السداد. المستند متعدد بنود الاقرار يبقى للمراجعة؛ استخدم الاضافات اليدوية بعد مراجعة توزيعه.
+Map each voucher once. Confirm the full invoice base only when it belongs entirely to one box and matches the selected account scope; otherwise enter the correct base manually. Payment amounts are not tax bases. Multi-box vouchers need manual allocation and review.,صنّف كل مستند مرة واحدة. اعتمد كامل صافي الفاتورة فقط إذا كان الوعاء يخص بندًا واحدًا بالكامل ويطابق نطاق الحسابات المختارة؛ وإلا أدخل الوعاء الصحيح يدويًا. لا يُستنتج الوعاء من السداد. المستند متعدد بنود الإقرار يبقى للمراجعة؛ استخدم الإضافات اليدوية بعد مراجعة توزيعه.
 Mastercard,ماستركارد
 Member,عضو
 Net Amount,صافي المبلغ
@@ -141,15 +141,15 @@ Net VAT for the Period,صافي الضريبة للفترة
 Net VAT for the Period (Provisional),صافي الضريبة للفترة (مبدئي)
 No report data. Refresh the report before printing.,لا توجد بيانات تقرير. حدّث التقرير قبل الطباعة.
 None,لا يوجد
-Nonzero tax in a zero-rated or exempt box,ضريبة غير صفرية في بند صفري او معفى
+Nonzero tax in a zero-rated or exempt box,ضريبة غير صفرية في بند صفري أو معفى
 Note,ملاحظة
 Opening,افتتاحي
 Opening Balance,الرصيد الافتتاحي
-Other GL Vouchers,مستندات الاستاذ الاخرى
+Other GL Vouchers,مستندات الأستاذ الأخرى
 Output,مخرجات
 Output VAT,ضريبة المخرجات
 Outstanding Amount,المبلغ المتبقي
-Overdue,متاخر
+Overdue,متأخر
 POS Profile,بروفايل نقاط البيع
 Paid,مسدد
 Paid Amount,المبلغ المدفوع
@@ -160,12 +160,12 @@ Party Type,نوع الطرف
 Payment Entry,سند صرف/قبض
 Payments and Journals Only,السندات والقيود فقط
 Payroll Entry,قيد رواتب
-Please select at least one Tax Account to filter by.,يرجى تحديد حساب ضريبي واحد على الاقل.
+Please select at least one Tax Account to filter by.,يرجى تحديد حساب ضريبي واحد على الأقل.
 Posting Date,تاريخ الترحيل
 Previous Period Corrections,تصحيحات الفترات السابقة
 Previous Period VAT Correction (+ / -),تصحيح ضريبة فترات سابقة (+ / −)
 Print format is unavailable. Update the app and migrate the site.,صيغة الطباعة غير متاحة. حدّث التطبيق ونفّذ ترحيل الموقع.
-Private healthcare and education for citizens,الخدمات الصحية والتعليم الاهلي للمواطنين
+Private healthcare and education for citizens,الخدمات الصحية والتعليم الأهلي للمواطنين
 Product Cost,تكلفة المنتج
 Project,المشروع
 Provisional VAT Payable,صافي مستحق مبدئي
@@ -174,16 +174,16 @@ Purchase Invoices,فواتير المشتريات
 Purchase Receipt,سند استلام مشتريات
 Purchase Returns,مرتجعات المشتريات
 Purchases,المشتريات
-Purchases subject to the standard rate,المشتريات الخاضعة للنسبة الاساسية
-Reconcile GL,مطابقة الاستاذ
+Purchases subject to the standard rate,المشتريات الخاضعة للنسبة الأساسية
+Reconcile GL,مطابقة الأستاذ
 Reconciliation,المطابقة
 "Reconciliation includes selected company, period, accounts and voucher before party, group and zero-net filters. Hidden rows are not accounting differences.",تشمل المطابقة الشركة والفترة والحسابات والمستند قبل فلاتر الطرف والمجموعة والصافي الصفري. الصفوف المخفية ليست فروقًا محاسبية.
 Remarks,الملاحظات
 Report,التقرير
 Return,مرتجع
-Return Box,بند الاقرار
-Return Layout Source,مرجع شكل الاقرار
-Return Status,حالة الاقرار
+Return Box,بند الإقرار
+Return Layout Source,مرجع شكل الإقرار
+Return Status,حالة الإقرار
 Returns,المرتجعات
 Returns Only,المرتجعات فقط
 Reverse-charge imports,الاستيرادات وفق الاحتساب العكسي
@@ -193,66 +193,66 @@ Review warnings:,تنبيهات المراجعة:
 Row Type,نوع الصف
 Sales,المبيعات
 Sales Invoice,فاتورة مبيعات
-Sales Invoice with Payment,المبيعات حسب طريقة الدفع
+Sales Invoice with Payment,فواتير المبيعات مع السداد
 Sales Invoices,فواتير المبيعات
 Sales Person,مندوب المبيعات
-Sales Person is mandatory,مندوب المبيعات الزامي
-Sales Receipt,ايصال مبيعات
+Sales Person is mandatory,مندوب المبيعات إلزامي
+Sales Receipt,إيصال مبيعات
 Sales Returns,مرتجعات المبيعات
-Sales subject to the standard rate,المبيعات الخاضعة للنسبة الاساسية
-Sales to citizens: private healthcare and education,المبيعات للمواطنين: الخدمات الصحية والتعليم الاهلي
+Sales subject to the standard rate,المبيعات الخاضعة للنسبة الأساسية
+Sales to citizens: private healthcare and education,المبيعات للمواطنين: الخدمات الصحية والتعليم الأهلي
 Save,حفظ
 Section,قسم
-Separate Manual Additions — Do Not Duplicate Voucher Amounts,اضافات يدوية مستقلة — لا تكرر مبالغ المستندات اعلاه
-Settings,الاعدادات
+Separate Manual Additions — Do Not Duplicate Voucher Amounts,إضافات يدوية مستقلة — لا تكرر مبالغ المستندات أعلاه
+Settings,الإعدادات
 Settlements,السندات والقيود
 Shareholder,مساهم
-Show Cancelled Entries,اظهار القيود الملغاة
-Show Credit / Debit in Company Currency,اظهار الدائن / المدين بعملة الشركة
-Show Items,اظهار المنتجات
-Show Net Values in Party Account,اظهار صافي القيم في حساب الطرف
-Show Opening Entries,اظهار القيود الافتتاحية
-Show Remarks,اظهار الملاحظات
+Show Cancelled Entries,إظهار القيود الملغاة
+Show Credit / Debit in Company Currency,إظهار الدائن / المدين بعملة الشركة
+Show Items,إظهار المنتجات
+Show Net Values in Party Account,إظهار صافي القيم في حساب الطرف
+Show Opening Entries,إظهار القيود الافتتاحية
+Show Remarks,إظهار الملاحظات
 Show Tax Account Details,تفصيل حسابات الضريبة
-Source document is unavailable; the amount comes from GL,المستند المصدر غير متاح؛ المبلغ ماخوذ من الاستاذ
-Standard-rated imports under reverse charge,الاستيرادات الخاضعة للنسبة الاساسية وفق الاحتساب العكسي
-Standard-rated imports with VAT paid at import,الاستيرادات الخاضعة للنسبة الاساسية والمدفوعة عند الاستيراد
-Standard-rated purchases,المشتريات بالنسبة الاساسية
+Source document is unavailable; the amount comes from GL,المستند المصدر غير متاح؛ المبلغ مأخوذ من الأستاذ
+Standard-rated imports under reverse charge,الاستيرادات الخاضعة للنسبة الأساسية وفق الاحتساب العكسي
+Standard-rated imports with VAT paid at import,الاستيرادات الخاضعة للنسبة الأساسية والمدفوعة عند الاستيراد
+Standard-rated purchases,المشتريات بالنسبة الأساسية
 Stock Entry,قيد مخزون
 Stock Reconciliation,تسوية مخزون
 Student,طالب
 Subcontracting Receipt,سند استلام تعاقد باطن
 Submitted,معتمد
-Subtotal,اجمالي قسم
+Subtotal,إجمالي قسم
 Supplier,مورد
 Supplier Invoice No,رقم فاتورة المورد
 Tax,الضريبة
 Tax Account,حساب الضريبة
 Tax Accounts,حسابات الضريبة
-Tax Addition,اضافة للضريبة
+Tax Addition,إضافة للضريبة
 Tax Adjustment Amount,مبلغ تعديل الوعاء
 Tax Amount,مبلغ الضريبة
 Tax Detail,تفصيل ضريبة
 Tax Id,الرقم الضريبي
 Tax Report - Detailed,التقرير الضريبي - مفصل
 Tax Report - Summary,التقرير الضريبي - مختصر
-Tax Report - VAT Return,التقرير الضريبي - جدول الاقرار
+Tax Report - VAT Return,التقرير الضريبي - جدول الإقرار
 Tax Report Summary,ملخص التقرير الضريبي
 Tax account is unclassified,حساب ضريبة غير مصنف
-Tax base has not been entered or confirmed,الوعاء لم يُحدد او يُعتمد
+Tax base has not been entered or confirmed,الوعاء لم يُحدد أو يُعتمد
 Tax base is unavailable; a payment amount is not a tax base,الوعاء الضريبي غير متاح؛ مبلغ السداد ليس وعاءً ضريبيًا
-Tax sign differs from the invoice net direction,اشارة الضريبة تختلف عن اتجاه صافي الفاتورة
+Tax sign differs from the invoice net direction,إشارة الضريبة تختلف عن اتجاه صافي الفاتورة
 Territory,المنطقة
-The company currency is not SAR; do not use these amounts for a Saudi VAT return.,عملة الشركة ليست الريال السعودي؛ لا تعتمد هذه الارقام للاقرار.
-"The report has a restricted scope. Remove party, type, group and voucher filters and include zero-tax invoices and zero-net movements.",نطاق التقرير مقيد. ازل فلاتر الطرف والنوع والمجموعة والمستند، واظهر الفواتير ذات الضرائب الصفرية والحركات ذات الصافي الصفري.
+The company currency is not SAR; do not use these amounts for a Saudi VAT return.,عملة الشركة ليست الريال السعودي؛ لا تعتمد هذه الأرقام للإقرار.
+"The report has a restricted scope. Remove party, type, group and voucher filters and include zero-tax invoices and zero-net movements.",نطاق التقرير مقيد. أزل فلاتر الطرف والنوع والمجموعة والمستند، وأظهر الفواتير ذات الضرائب الصفرية والحركات ذات الصافي الصفري.
 The server did not return an Excel file,لم يُرجع الخادم ملف Excel
-"These are additions, not replacement totals. Explicitly enter zero for unused boxes after checking. Imports, deductions and corrections require review; no assumed tax rate is used.",الخانات هنا مبالغ اضافية وليست بديلًا عن الاجماليات المحسوبة. ادخل صفرًا صراحةً للبند غير المستخدم بعد التحقق. مبالغ الاستيراد والخصم والتصحيحات تحتاج مراجعة؛ لا يحسبها التقرير من نسبة مفترضة.
-To Date,الى تاريخ
-To Time,الى وقت
-Total,الاجمالي
-Total Purchases,اجمالي المشتريات
-Total Sales,اجمالي المبيعات
-Total {0},اجمالي {0}
+"These are additions, not replacement totals. Explicitly enter zero for unused boxes after checking. Imports, deductions and corrections require review; no assumed tax rate is used.",الخانات هنا مبالغ إضافية وليست بديلًا عن الإجماليات المحسوبة. أدخل صفرًا صراحةً للبند غير المستخدم بعد التحقق. مبالغ الاستيراد والخصم والتصحيحات تحتاج مراجعة؛ لا يحسبها التقرير من نسبة مفترضة.
+To Date,إلى تاريخ
+To Time,إلى وقت
+Total,الإجمالي
+Total Purchases,إجمالي المشتريات
+Total Sales,إجمالي المبيعات
+Total {0},إجمالي {0}
 Transaction Currency,عملة المعاملة
 Type,النوع
 Unclassified,غير مصنف
@@ -261,8 +261,8 @@ Unpaid,غير مسدد
 VAT Amount,مبلغ الضريبة
 VAT Payable (Provisional),صافي الضريبة المستحقة (مبدئي)
 VAT Registration Number,الرقم الضريبي
-VAT Return,الاقرار
-VAT Return Table,جدول اقرار ضريبة القيمة المضافة
+VAT Return,الإقرار
+VAT Return Table,جدول إقرار ضريبة القيمة المضافة
 VAT registration number is missing,الرقم الضريبي غير متوفر
 Value,القيمة
 Visa,فيزا
@@ -280,7 +280,7 @@ Zero-rated purchases,المشتريات الصفرية
 Company is required,الشركة مطلوبة
 Daily,يومي
 From Date and To Date are required,تاريخ البداية والنهاية مطلوبان
-From Date cannot be greater than To Date,تاريخ البداية لا يمكن ان يكون اكبر من تاريخ النهاية
+From Date cannot be greater than To Date,تاريخ البداية لا يمكن أن يكون أكبر من تاريخ النهاية
 Item Group,التصنيف
 Order Type,نوع الطلب
 Period,الفترة
@@ -290,30 +290,30 @@ Select Entity,اختيار الكيان
 Select Item,اختار المنتج
 Shift Sales,مبيعات الوردية
 Unspecified,غير محدد
-Weekly,اسبوعي
+Weekly,أسبوعي
 A blank base is unavailable; totals include known net amounts only. ,الخانة الفارغة تعني وعاءً غير متاح؛ المجاميع تشمل الصافي المعروف فقط.
-A voucher must be mapped only once in the declaration.,يجب ربط المستند مرة واحدة فقط في الاقرار.
+A voucher must be mapped only once in the declaration.,يجب ربط المستند مرة واحدة فقط في الإقرار.
 Access Password,كلمة مرور الوصول
 Account & Credentials,الحساب وبيانات الدخول
 Account No,رقم الحساب
 Account URL,رابط الحساب
-Account details are explanatory; each document contributes to totals only once. ,تفاصيل الحسابات للشرح؛ اجمالي المستند يُحتسب مرة واحدة فقط.
+Account details are explanatory; each document contributes to totals only once. ,تفاصيل الحسابات للشرح؛ إجمالي المستند يُحتسب مرة واحدة فقط.
 Account {0} does not exists,الحساب {0} غير موجود
 Activation Message Template,قالب رسالة التفعيل
 Active,نشط
 Activity Name,اسم النشاط
-Additional Services,خدمات اضافية
+Additional Services,خدمات إضافية
 Always,دائماً
 Amounts are in company currency. The full invoice net amount is not allocated to selected tax accounts. ,المبالغ بعملة الشركة. صافي الفاتورة كامل وليس موزعًا على الحسابات المختارة.
 Annual,سنوي
 AnyDesk ID,رقم AnyDesk
-Automation Credentials,بيانات ربط الاتمتة
-Automation Hosting,استضافة الاتمتة
-Automation Platform,منصة الاتمتة
-Automation URL,رابط الاتمتة
+Automation Credentials,بيانات ربط الأتمتة
+Automation Hosting,استضافة الأتمتة
+Automation Platform,منصة الأتمتة
+Automation URL,رابط الأتمتة
 Awareness,وعي
 Backup Scheduled,جدولة النسخ الاحتياطي
-Base Amount (Company Currency),المبلغ الاساسي (عملة الشركة)
+Base Amount (Company Currency),المبلغ الأساسي (عملة الشركة)
 Billing & Dates,الفوترة والتواريخ
 Billing Period,فترة الاشتراك
 Branch / Location,الفرع / الموقع
@@ -325,68 +325,68 @@ Campaign Goal,هدف الحملة
 "Can not filter based on Child Account, if grouped by Account",لا يمكن التصفية بناءً على الحساب الفرعي عند التجميع حسب الحساب
 "Can not filter based on Voucher No, if grouped by Voucher",لا يمكن التصفية بناءً على رقم المستند عند التجميع حسب المستند
 Capacity & Licenses,السعة والتراخيص
-Carried credit must be entered as a positive amount.,يجب ادخال الرصيد المرحّل كمبلغ موجب.
-Classification settings must contain rows.,يجب ان تحتوي اعدادات التصنيف على صفوف.
+Carried credit must be entered as a positive amount.,يجب إدخال الرصيد المرحّل كمبلغ موجب.
+Classification settings must contain rows.,يجب أن تحتوي إعدادات التصنيف على صفوف.
 Clearance Date,تاريخ المقاصة
 Client Server,سيرفر العميل
 Cloud,سحابي
 Commercial Register No,رقم السجل التجاري
-Company Name (English),اسم الشركة (بالانجليزي)
+Company Name (English),اسم الشركة (بالإنجليزي)
 Company Server,سيرفر الشركة
-Connected Systems,الانظمة المربوطة
+Connected Systems,الأنظمة المربوطة
 Connection Reason,سبب الربط
 Connection Type,نوع الربط
 Connection URL,رابط الربط
 Contact Person,شخص التواصل
-"Control which Service Subscription fields are visible, mandatory, or included in WhatsApp messages for this service.",تحكم في الحقول الظاهرة والالزامية والتي تُرسل في رسائل الواتساب لهذه الخدمة.
-Created By,انشئ بواسطة
+"Control which Service Subscription fields are visible, mandatory, or included in WhatsApp messages for this service.",تحكم في الحقول الظاهرة والإلزامية والتي تُرسل في رسائل الواتساب لهذه الخدمة.
+Created By,أنشئ بواسطة
 Custom,مخصص
 Custom API,ربط برمجي مخصص (API)
 Customer Device,جهاز العميل
-Customer Devices,اجهزة العميل
+Customer Devices,أجهزة العميل
 Dedicated,مخصص (Dedicated)
 Default,افتراضي
 Default Billing Period,فترة الاشتراك الافتراضية
 Device Name,اسم الجهاز
 Device Type,نوع الجهاز
-Devices Count,عدد الاجهزة
+Devices Count,عدد الأجهزة
 Domain,الدومين
 Domain Registrar,موقع الدومين (المسجّل)
-"Domain, Hosting, Website & Email",الدومين والاستضافة والموقع والايميل
+"Domain, Hosting, Website & Email",الدومين والاستضافة والموقع والإيميل
 Dongle Number,رقم الدارة
-Duration (Months),مدة الاشتراك (بالاشهر)
-Email,البريد الالكتروني
-Emails Count,عدد الايميلات
+Duration (Months),مدة الاشتراك (بالأشهر)
+Email,البريد الإلكتروني
+Emails Count,عدد الإيميلات
 Enable WhatsApp Alerts,تفعيل تنبيهات الواتساب
 End Date,نهاية الاشتراك
-English Name,الاسم بالانجليزي
+English Name,الاسم بالإنجليزي
 Expired,منتهي
 Expiring Soon,قريب الانتهاء
 Field Label,تسمية الحقل
 Field Rules,قواعد الحقول
 Fieldname,الاسم البرمجي للحقل
-From Date must not be after To Date.,تاريخ البداية يجب الا يكون بعد تاريخ النهاية.
+From Date must not be after To Date.,تاريخ البداية يجب ألا يكون بعد تاريخ النهاية.
 Has Domain,يوجد دومين
 Has Hosting,يوجد استضافة
 Has Website,يوجد موقع
 Hosting Provider,موقع الاستضافة
 Hosting Size,حجم الاستضافة
 Hosting Type,نوع الاستضافة
-Includes Data Entry,يشمل ادخال بيانات
-Includes Tax Filing,يشمل رفع الاقرار الضريبي
+Includes Data Entry,يشمل إدخال بيانات
+Includes Tax Filing,يشمل رفع الإقرار الضريبي
 Invalid Order Type: {0},نوع ترتيب غير صالح: {0}
 Invalid Type: {0},نوع غير صالح: {0}
-Invalid classification settings.,اعدادات التصنيف غير صالحة.
+Invalid classification settings.,إعدادات التصنيف غير صالحة.
 Invalid manual amount.,المبلغ اليدوي غير صالح.
 Invalid message type,نوع رسالة غير صالح
 Invalid {0}: {1},{0} غير صالح: {1}
 Is Active,مفعّل
 Item Name,اسم الصنف
 Laptop,لابتوب
-Laptops Count,عدد اجهزة اللابتوب
-Last WhatsApp Message,اخر رسالة واتساب
-Last WhatsApp Sent On,تاريخ اخر ارسال واتساب
-Last WhatsApp Type,نوع اخر رسالة واتساب
+Laptops Count,عدد أجهزة اللابتوب
+Last WhatsApp Message,آخر رسالة واتساب
+Last WhatsApp Sent On,تاريخ آخر إرسال واتساب
+Last WhatsApp Type,نوع آخر رسالة واتساب
 Leads,عملاء محتملون
 License Key,مفتاح الترخيص
 License Type,نوع الترخيص
@@ -395,18 +395,18 @@ Mail Panel URL,رابط لوحة البريد
 Mail Panel Username,اسم مستخدم لوحة البريد
 "Maintenance, Accounting & Marketing",الصيانة والمحاسبة والتسويق
 Manager Name,اسم المدير
-Mandatory,الزامي
-Manual amounts must be finite.,يجب ان تكون المبالغ اليدوية ارقاماً محددة.
-Manual declaration rows must have unique valid box numbers.,يجب ان تحتوي صفوف الاقرار اليدوية على ارقام بنود فريدة وصالحة.
+Mandatory,إلزامي
+Manual amounts must be finite.,يجب أن تكون المبالغ اليدوية أرقاماً محددة.
+Manual declaration rows must have unique valid box numbers.,يجب أن تحتوي صفوف الإقرار اليدوية على أرقام بنود فريدة وصالحة.
 Marketing Channels,المنصات التسويقية المستهدفة
 Marketing Consent,الموافقة التسويقية
-Missing mandatory fields for {0}: {1},حقول الزامية ناقصة لخدمة {0}: {1}
+Missing mandatory fields for {0}: {1},حقول إلزامية ناقصة لخدمة {0}: {1}
 Mobile / WhatsApp,الجوال / الواتساب
 Mode of Payment,طريقة الدفع
 Monitors Count,عدد الشاشات
 Monthly,شهري
-Monthly Ad Budget,الميزانية الاعلانية الشهرية
-"Network, VPS, PBX & Automation",الشبكات وVPS والسنترال والاتمتة
+Monthly Ad Budget,الميزانية الإعلانية الشهرية
+"Network, VPS, PBX & Automation",الشبكات وVPS والسنترال والأتمتة
 New,جديد
 No,لا
 No Mobile,لا يوجد رقم جوال
@@ -416,20 +416,20 @@ On Activation,عند التفعيل
 On Reminder,عند التذكير
 Onboarding & Signup Details,بيانات فتح الحساب والتسجيل
 One-Time,مرة واحدة
-Optional header/footer text for activation WhatsApp messages.,نص اختياري لمقدمة او خاتمة رسالة التفعيل عبر الواتساب.
-Optional header/footer text for expiry reminder WhatsApp messages.,نص اختياري لمقدمة او خاتمة رسالة التذكير قبل الانتهاء عبر الواتساب.
-Other,اخرى
-PC Count,عدد الاجهزة المكتبية
+Optional header/footer text for activation WhatsApp messages.,نص اختياري لمقدمة أو خاتمة رسالة التفعيل عبر الواتساب.
+Optional header/footer text for expiry reminder WhatsApp messages.,نص اختياري لمقدمة أو خاتمة رسالة التذكير قبل الانتهاء عبر الواتساب.
+Other,أخرى
+PC Count,عدد الأجهزة المكتبية
 Password,كلمة المرور
 Payment Terms Template,قالب شروط الدفع
 Pending Activation,قيد التفعيل
 Platform Name,اسم المنصة
 Please select a Company.,يرجى اختيار الشركة.
 Please select both dates.,يرجى تحديد التاريخين.
-Plugins List,اسماء الاضافات
+Plugins List,أسماء الإضافات
 Populate Subscription Fields,جلب حقول شاشة الاشتراكات
 Preview WhatsApp Message,معاينة رسالة الواتساب
-Primary Email,الايميل الاساسي
+Primary Email,الإيميل الأساسي
 Printers Count,عدد الطابعات
 Product / Item,المنتج / الصنف
 Program Name,اسم البرنامج
@@ -441,25 +441,25 @@ Quick Login URL,رابط الدخول السريع
 Rate,السعر
 Reference No,رقم المرجع
 Referral Source,مصدر المعرفة
-Reminder Days Before Expiry,ايام التذكير قبل الانتهاء
+Reminder Days Before Expiry,أيام التذكير قبل الانتهاء
 Reminder Message Template,قالب رسالة التذكير
-Remote Devices,اجهزة الدعم عن بُعد
+Remote Devices,أجهزة الدعم عن بُعد
 Renewal,تجديد
 Reporting URL,رابط لوحة التقارير
 Review warnings: ,مراجعة التنبيهات: 
 Review: Classify Tax Accounts,مراجعة: تصنيف حسابات الضريبة
-Review: Configure VAT Return,مراجعة: اعداد جدول الاقرار الضريبي
+Review: Configure VAT Return,مراجعة: إعداد جدول الإقرار الضريبي
 Review: Data Warnings,مراجعة: تنبيهات البيانات
-Review: Reconcile GL,مراجعة: مطابقة دفتر الاستاذ
+Review: Reconcile GL,مراجعة: مطابقة دفتر الأستاذ
 RustDesk ID,رقم RustDesk
 Sales Model,نوع البيع
 Sales Partner,شريك المبيعات
 Security Type,نوع الحماية
 Select an account to print in account currency,اختر حساباً للطباعة بعملة الحساب
-Selected accounts must be ledger accounts of the selected Company.,يجب ان تكون الحسابات المختارة حسابات دفتر استاذ تابعة للشركة المحددة.
+Selected accounts must be ledger accounts of the selected Company.,يجب أن تكون الحسابات المختارة حسابات دفتر أستاذ تابعة للشركة المحددة.
 Semi-Annual,نصف سنوي
-Send in WhatsApp,الارسال في الواتساب
-Separate Manual Additions \u2014 Do Not Duplicate Voucher Amounts,اضافات يدوية منفصلة — لا تكرر مبالغ المستندات
+Send in WhatsApp,الإرسال في الواتساب
+Separate Manual Additions \u2014 Do Not Duplicate Voucher Amounts,إضافات يدوية منفصلة — لا تكرر مبالغ المستندات
 Serial Number,السيريال نمبر
 Series,التسلسل
 Server,سيرفر
@@ -477,9 +477,9 @@ Software Type,نوع البرنامج
 Start Date,بداية الاشتراك
 Status,الحالة
 Subscription Activation Details: {0},تفاصيل تفعيل اشتراك: {0}
-Subscription Additional Service,خدمة اضافية للاشتراك
+Subscription Additional Service,خدمة إضافية للاشتراك
 Subscription Renewal Reminder: {0},تذكير بتجديد اشتراك: {0}
-Subscription Service,اسماء الخدمات
+Subscription Service,أسماء الخدمات
 Subscription Status,حالة الاشتراك
 Subscription Type,نوع الاشتراك
 Subscriptions,الاشتراكات
@@ -506,56 +506,16 @@ Warehouses Count,عدد المستودعات
 Website Type,نوع الموقع
 Website URL,رابط الموقع
 WhatsApp,واتساب
-WhatsApp Notification Log,سجل اشعارات الواتساب
+WhatsApp Notification Log,سجل إشعارات الواتساب
 WhatsApp Number,رقم الواتساب
-WhatsApp Numbers Count,عدد ارقام الواتساب
+WhatsApp Numbers Count,عدد أرقام الواتساب
 WhatsApp Service Number,رقم خدمة الواتساب
 WhatsApp Templates,قوالب رسائل الواتساب
 Workflows Count,عدد السيناريوهات
-ZATCA Phase,مرحلة الفوترة الالكترونية (الزكاة)
+ZATCA Phase,مرحلة الفوترة الإلكترونية (الزكاة)
 party,الطرف
-{0} and {1} are mandatory,{0} و {1} الزاميان
-{0} is mandatory,{0} الزامي
+{0} and {1} are mandatory,{0} و {1} إلزاميان
+{0} is mandatory,{0} إلزامي
 Employee / Contact,الموظف / جهة الاتصال
 Remote Program,برنامج الريموت
 Remote ID,رقم الـ ID
-
-Subscription Tracking,متابعة الاشتراكات
-Follow-up Lists,قوائم المتابعة
-Masters & Records,السجلات والبيانات الاساسية
-Service Subscriptions,اشتراكات الخدمات
-Subscription Services,خدمات الاشتراكات
-Active & Expiring Subscriptions,الاشتراكات النشطة وقريبة الانتهاء
-Pending Activation Subscriptions,الاشتراكات قيد التفعيل
-{} Active,{} نشط
-{} Expiring,{} قريب الانتهاء
-{} Pending,{} قيد التفعيل
-Account Details,بيانات الحساب
-Capacity & Usage,السعة والاستخدام
-Licenses & Software,التراخيص والبرامج
-Domain & Hosting,الدومين والاستضافة
-Website Design,تصميم الموقع / المتجر
-Email Package,باقة الايميلات
-Network Connection,الربط والشبكات
-Service Provider,مزود الخدمة
-Automation,الاتمتة
-Maintenance Contract,عقد الصيانة
-Accounting Services,الخدمات المحاسبية
-Marketing,التسويق
-Program,البرنامج
-License Items,جدول التراخيص
-Domains & Hosting Items,جدول الدومينات والاستضافة
-Email Accounts,حسابات الايميل
-Network Connections,روابط الربط
-VPS Servers,سيرفرات VPS
-PBX Devices,اجهزة السنترال
-WhatsApp Numbers,ارقام الواتساب
-Automation Workflows,سيناريوهات الاتمتة
-Label / Device,الاسم / الجهاز
-Display Name,الاسم المعروض
-Workflow Name,اسم السيناريو
-
-Internal (Company),اشتراك داخلي (للشركة)
-Company is mandatory for internal subscriptions,الشركة الزامية للاشتراكات الداخلية
-Customer is mandatory,العميل الزامي
-End Date is mandatory,تاريخ النهاية الزامي
