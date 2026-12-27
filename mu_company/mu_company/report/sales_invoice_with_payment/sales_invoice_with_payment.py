@@ -5,7 +5,7 @@ import frappe
 from frappe import _
 
 
-# الأعمدة الثابتة التي يجب ألا تتعارض مع أسماء طرق الدفع الديناميكية
+# الاعمدة الثابتة التي يجب الا تتعارض مع اسماء طرق الدفع الديناميكية
 RESERVED_FIELDNAMES = {
     "sales_invoice",
     "posting_date",
@@ -34,7 +34,7 @@ def execute(filters=None):
 
 
 def get_payment_mode_fieldname(mode_of_payment, used_keys):
-    """توليد fieldname آمن لا يتعارض مع الأعمدة الثابتة أو مع بعضه."""
+    """توليد fieldname امن لا يتعارض مع الاعمدة الثابتة او مع بعضه."""
     base_key = "mop_" + frappe.scrub(mode_of_payment)
     key = base_key
     counter = 1
@@ -47,13 +47,18 @@ def get_payment_mode_fieldname(mode_of_payment, used_keys):
 
 def get_payment_modes(filters):
     """
-    إرجاع قائمة طرق الدفع كـ list of dicts: {mode, fieldname}.
-    إذا تم اختيار بروفايل نقاط بيع، تُعرض فقط طرق الدفع الخاصة به.
+    ارجاع قائمة طرق الدفع كـ list of dicts: {mode, fieldname}.
+    اذا تم اختيار بروفايل نقاط بيع، تُعرض فقط طرق الدفع الخاصة به.
     """
     used_keys = {}
     modes = []
 
     pos_profile = filters.get("pos_profile")
+    mode_of_payment = filters.get("mode_of_payment")
+
+    if mode_of_payment:
+        fieldname = get_payment_mode_fieldname(mode_of_payment, used_keys)
+        return [{"mode": mode_of_payment, "fieldname": fieldname}]
 
     if pos_profile:
         # طرق الدفع المعرّفة داخل بروفايل نقاط البيع نفسه
@@ -236,7 +241,7 @@ def get_data(filters, payment_modes):
     for payment in payment_data:
         if not payment.mode_of_payment:
             continue
-        # نعرض فقط طرق الدفع المطابقة للأعمدة الحالية (مهم عند فلترة البروفايل)
+        # نعرض فقط طرق الدفع المطابقة للاعمدة الحالية (مهم عند فلترة البروفايل)
         field = mode_to_field.get(payment.mode_of_payment)
         if not field or field not in valid_fieldnames:
             continue
@@ -245,7 +250,7 @@ def get_data(filters, payment_modes):
             payment_map[payment.invoice].get(field, 0) + payment.amount
         )
 
-    # 3. تكلفة المنتج — الحالة الأولى: Update Stock مفعّل في الفاتورة
+    # 3. تكلفة المنتج — الحالة الاولى: Update Stock مفعّل في الفاتورة
     product_cost_data = frappe.db.sql(
         """
         SELECT
@@ -268,7 +273,7 @@ def get_data(filters, payment_modes):
         row.sales_invoice: (row.product_cost or 0) for row in product_cost_data
     }
 
-    # الحالة الثانية: Update Stock مطفأ - نجلب التكلفة من Delivery Note
+    # الحالة الثانية: Update Stock مطفا - نجلب التكلفة من Delivery Note
     missing_invoices = [inv for inv in invoice_names if inv not in product_cost_map]
 
     if missing_invoices:
@@ -296,7 +301,7 @@ def get_data(filters, payment_modes):
             product_cost_map[row.sales_invoice] = row.product_cost or 0
 
     # الحالة الثالثة (fallback): الفواتير التي ما زالت بلا تكلفة (= 0)
-    # نحسب التكلفة التقديرية من سعر التقييم / آخر سعر شراء في بطاقة الصنف
+    # نحسب التكلفة التقديرية من سعر التقييم / اخر سعر شراء في بطاقة الصنف
     still_missing = [
         inv
         for inv in invoice_names
@@ -320,7 +325,7 @@ def get_data(filters, payment_modes):
         # تمييز الصفوف التي تكلفتها صفر (لا valuation ولا سعر شراء)
         row.has_zero_cost = 1 if not product_cost else 0
 
-        # صافي الربح = الإجمالي قبل الضريبة − التكلفة
+        # صافي الربح = الاجمالي قبل الضريبة − التكلفة
         net_total = row.net_total or 0
         row.net_profit = net_total - row.product_cost
 
@@ -334,7 +339,7 @@ def get_data(filters, payment_modes):
 def get_fallback_cost_from_items(invoice_names):
     """
     حساب التكلفة التقديرية للفواتير التي ليس لها تكلفة من حركة المخزون.
-    الأولوية: valuation_rate من بطاقة الصنف، ثم last_purchase_rate.
+    الاولوية: valuation_rate من بطاقة الصنف، ثم last_purchase_rate.
     تُحسب على مستوى بند الفاتورة (qty * تكلفة الوحدة التقديرية).
     """
     item_rows = frappe.db.sql(
@@ -393,6 +398,10 @@ def get_conditions(filters):
         conditions.append("si.company = %(company)s")
     if filters.get("pos_profile"):
         conditions.append("si.pos_profile = %(pos_profile)s")
+    if filters.get("mode_of_payment"):
+        conditions.append(
+            "EXISTS (SELECT 1 FROM `tabSales Invoice Payment` sip WHERE sip.parent = si.name AND sip.mode_of_payment = %(mode_of_payment)s)"
+        )
     if filters.get("status"):
         conditions.append("si.status = %(status)s")
 

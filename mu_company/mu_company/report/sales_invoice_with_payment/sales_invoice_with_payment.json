@@ -46,6 +46,14 @@
    "wildcard_filter": 0
   },
   {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Link",
+   "label": "Mode of Payment",
+   "mandatory": 0,
+   "options": "Mode of Payment",
+   "wildcard_filter": 0
+  },
+  {
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",

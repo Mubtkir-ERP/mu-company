@@ -46,7 +46,7 @@ frappe.query_reports["Sales Invoice with Payment"] = {
 			options: "Customer",
 		},
 		{
-			// فلتر بروفايل نقاط البيع — غير إجباري
+			// فلتر بروفايل نقاط البيع — غير اجباري
 			fieldname: "pos_profile",
 			label: __("POS Profile"),
 			fieldtype: "Link",
@@ -58,6 +58,14 @@ frappe.query_reports["Sales Invoice with Payment"] = {
 					return { filters: { company: company } };
 				}
 			},
+		},
+		{
+			// فلتر طريقة الدفع — غير اجباري
+			fieldname: "mode_of_payment",
+			label: __("Mode of Payment"),
+			fieldtype: "Link",
+			options: "Mode of Payment",
+			reqd: 0,
 		},
 		{
 			fieldname: "status",
@@ -82,12 +90,12 @@ frappe.query_reports["Sales Invoice with Payment"] = {
 	formatter: function (value, row, column, data, default_formatter) {
 		value = default_formatter(value, row, column, data);
 
-		// تمييز عمود التكلفة باللون الأحمر إذا كانت صفر (لا توجد تكلفة معروفة)
+		// تمييز عمود التكلفة باللون الاحمر اذا كانت صفر (لا توجد تكلفة معروفة)
 		if (column.fieldname === "product_cost" && data && data.has_zero_cost) {
 			value = `<span style="color: var(--red-500, #e24c4c); font-weight: 600;">${value}</span>`;
 		}
 
-		// تلوين صافي الربح: أخضر للموجب، أحمر للسالب
+		// تلوين صافي الربح: اخضر للموجب، احمر للسالب
 		if (column.fieldname === "net_profit" && data) {
 			const color =
 				flt(data.net_profit) < 0
